@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>हर्ष & महक – विवाह निमंत्रण</title>
+<meta property="og:title" content="हर्ष & महक">
+<meta property="og:description" content="आप सादर आमंत्रित हैं! 14 फ़रवरी 2027 को शुभ विवाह में पधारें।">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--sky1:#ffd9a0;--sky2:#f7a35c;--maroon:#6e1423;--gold:#c8962e;--paper:#fff6e6;--ink:#3b1a1a;
+--serif:'Tiro Devanagari Hindi',Georgia,serif;--sans:'Noto Sans Devanagari',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);text-align:center;line-height:1.8}
+section{padding:64px 22px;max-width:560px;margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--maroon)}
+h2{font-size:1.7rem;margin-bottom:10px}
+
+/* gate */
+#gate{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+background:linear-gradient(var(--maroon),#3d0a15);color:#fff;transition:opacity .8s,visibility .8s}
+#gate.hide{opacity:0;visibility:hidden}
+#gate .om{font-family:var(--serif);font-size:3rem;color:var(--gold)}
+#gate button{font:inherit;font-size:1.1rem;padding:14px 34px;border:1px solid var(--gold);background:transparent;color:#fff;border-radius:40px;cursor:pointer}
+#gate button:hover,#gate button:focus-visible{background:var(--gold);color:var(--maroon)}
+#gate small{opacity:.7}
+
+/* hero */
+.hero{max-width:none;min-height:100svh;padding:0;position:relative;overflow:hidden;
+background:linear-gradient(#f9c27d 0,#ffe3b3 45%,#fff6e6 100%);display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.sun{position:absolute;top:30%;left:50%;width:280px;height:280px;margin-left:-140px;border-radius:50%;
+background:radial-gradient(circle,#fff3c4 0,#ffc65a 55%,rgba(255,170,60,0) 72%);animation:glow 6s ease-in-out infinite alternate}
+@keyframes glow{to{transform:scale(1.12)}}
+.jai{position:relative;margin-top:56px;font-family:var(--serif);font-size:1.5rem;color:var(--maroon)}
+.hero h1{position:relative;font-size:clamp(2.6rem,12vw,4.2rem);line-height:1.2;margin-top:14px;text-shadow:0 2px 0 #fff8}
+.scene{position:absolute;bottom:0;left:0;width:100%;height:46%}
+.hint{position:absolute;bottom:14px;width:100%;font-size:.9rem;color:#fff;z-index:2}
+.bells{position:absolute;top:0;left:0;width:100%;display:flex;justify-content:space-around;pointer-events:none}
+.bell{width:26px;transform-origin:top center;animation:sw 3.4s ease-in-out infinite alternate}
+.bell:nth-child(even){animation-delay:-1.7s;height:auto}
+.bell i{display:block;width:2px;height:34px;background:var(--gold);margin:0 auto}
+.bell b{display:block;height:24px;background:var(--gold);border-radius:50% 50% 6px 6px}
+@keyframes sw{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+
+/* couple */
+.shloka{font-family:var(--serif);font-size:1.15rem;color:var(--maroon);margin:10px 0 26px}
+.fam{font-size:.95rem;margin:14px 0}
+.name{font-family:var(--serif);font-size:3rem;color:var(--maroon);line-height:1.2}
+.sang{font-family:var(--serif);color:var(--gold);font-size:1.6rem;margin:10px 0}
+.mandala{width:150px;height:150px;margin:0 auto 10px;opacity:.9;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* date */
+.dateband{max-width:none;background:var(--maroon);color:#fff;padding:60px 22px}
+.dateband h2{color:var(--gold)}
+.dgrid{display:flex;justify-content:center;gap:14px;margin:22px 0}
+.dgrid div{border:1px solid var(--gold);padding:12px 18px;min-width:84px}
+.dgrid b{display:block;font-family:var(--serif);font-size:2.4rem;font-weight:400;color:#fff}
+.dgrid span{font-size:.85rem;color:var(--gold)}
+
+/* timeline */
+.tl{position:relative;margin-top:30px;text-align:left}
+.tl:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--gold);opacity:.5}
+.ev{position:relative;width:calc(50% - 22px);background:#fff;border:1px solid var(--gold);outline:1px solid #e9cf95;outline-offset:3px;padding:14px;margin-bottom:26px;text-align:center}
+.ev:nth-child(odd){margin-right:auto}
+.ev:nth-child(even){margin-left:auto}
+.ev:after{content:"❀";position:absolute;top:14px;color:var(--gold);background:var(--paper);width:24px;font-size:1.1rem;text-align:center}
+.ev:nth-child(odd):after{right:-35px}
+.ev:nth-child(even):after{left:-35px}
+.ev small{color:#8a5a1a;font-size:.8rem}
+.ev h3{font-size:1.15rem;line-height:1.4}
+.ev p{font-size:.82rem;line-height:1.5}
+.ev a{color:var(--maroon);font-size:.82rem}
+
+/* misc */
+#tag{font-family:var(--serif);font-size:1.5rem;color:var(--maroon);background:#fff;border:1px dashed var(--gold);padding:12px 20px;display:inline-block;cursor:pointer;margin-top:8px}
+.btn{display:inline-block;margin:6px;padding:10px 24px;border-radius:30px;background:var(--maroon);color:#fff;text-decoration:none;font-size:.95rem}
+.btn.wa{background:#1f8f4a}
+.venue{background:#fff;border:1px solid var(--gold);padding:26px;margin-top:16px}
+.count{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.count div{background:var(--maroon);color:#fff;padding:12px 8px;min-width:70px;border-radius:4px}
+.count b{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:400;color:var(--gold)}
+.count span{font-size:.8rem}
+footer{padding:30px;font-size:.85rem;color:#8a5a1a}
+#mute{position:fixed;right:14px;bottom:14px;z-index:40;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:var(--maroon);color:#fff;font-size:1.2rem;cursor:pointer;display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<div id="gate">
+  <div class="om">ॐ</div>
+  <p>आपके लिए एक निमंत्रण</p>
+  <button id="open">निमंत्रण खोलें</button>
+  <small>संगीत के साथ देखें</small>
+</div>
+<button id="mute" aria-label="संगीत चालू/बंद">🔊</button>
+<audio id="song" src="music.mp3" loop preload="auto"></audio>
+
+<!-- ========= EDIT TEXT BELOW ========= -->
+<section class="hero">
+  <div class="bells" aria-hidden="true">
+    <div class="bell"><i></i><b></b></div><div class="bell"><i></i><b></b></div><div class="bell"><i></i><b></b></div>
+    <div class="bell"><i></i><b></b></div><div class="bell"><i></i><b></b></div><div class="bell"><i></i><b></b></div>
+  </div>
+  <div class="sun" aria-hidden="true"></div>
+  <p class="jai">॥ श्री गणेशाय नमः ॥</p>
+  <h1>हर्ष<br>&amp;<br>महक</h1>
+  <svg class="scene" viewBox="0 0 400 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 120 L70 60 L140 110 L210 40 L290 105 L350 70 L400 100 V200 H0Z" fill="#e59a5b" opacity=".6"/>
+    <path d="M0 150 L90 100 L170 140 L260 90 L340 135 L400 115 V200 H0Z" fill="#b8643a" opacity=".75"/>
+    <g fill="#6e1423">
+      <rect x="170" y="110" width="60" height="70"/>
+      <path d="M160 112 H240 L200 78Z"/>
+      <path d="M180 78 H220 L200 48Z"/>
+      <rect x="198" y="26" width="3" height="24"/>
+      <path d="M201 26 L216 31 L201 36Z" fill="#c8962e"/>
+      <rect x="190" y="140" width="20" height="40" fill="#ffd27a"/>
+    </g>
+    <rect y="178" width="400" height="22" fill="#6e1423"/>
+  </svg>
+  <p class="hint">नीचे स्क्रॉल करें ↓</p>
+</section>
+
+<section>
+  <p class="shloka">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+  <p class="fam">स्व. श्रीमती __ देवी &amp; स्व. श्री __ जी<br>बड़ों के आशीर्वाद और हर्ष के साथ, हम आपको अपने परिवार के विवाह में सादर आमंत्रित करते हैं</p>
+  <svg class="mandala" viewBox="-50 -50 100 100" aria-hidden="true" fill="none" stroke="#c8962e" stroke-width=".7">
+    <g id="p"><ellipse rx="6" ry="20" cy="-22"/></g>
+    <use href="#p" transform="rotate(30)"/><use href="#p" transform="rotate(60)"/><use href="#p" transform="rotate(90)"/>
+    <use href="#p" transform="rotate(120)"/><use href="#p" transform="rotate(150)"/><use href="#p" transform="rotate(180)"/>
+    <use href="#p" transform="rotate(210)"/><use href="#p" transform="rotate(240)"/><use href="#p" transform="rotate(270)"/>
+    <use href="#p" transform="rotate(300)"/><use href="#p" transform="rotate(330)"/><circle r="8"/>
+  </svg>
+  <div class="name">हर्ष गुप्ता</div>
+  <p class="fam">सुपुत्र श्रीमती __ &amp; श्री __<br>मूल निवासी __</p>
+  <div class="sang">संग</div>
+  <div class="name">महक गुप्ता</div>
+  <p class="fam">सुपुत्री श्रीमती __ &amp; श्री __<br>मूल निवासी __</p>
+</section>
+
+<section class="dateband">
+  <h2>एक अविस्मरणीय शुभ तिथि</h2>
+  <div class="dgrid"><div><b>14</b><span>दिन</span></div><div><b>FEB</b><span>महीना</span></div><div><b>2027</b><span>वर्ष</span></div></div>
+  <p>अपना कैलेंडर चिह्नित कीजिए — आपका हमारे साथ होना हमारे लिए सम्मान की बात होगी।</p>
+</section>
+
+<section>
+  <h2>आइए मिलकर दुआ दें दूल्हे और दुल्हन को</h2>
+  <p>हमारे दिल खुशियों से भरे हैं। आइए, हमारे प्रेम का उत्सव मनाएं और इस दिन को एक सुंदर, यादगार पल बनाने में हमारा साथ दें!</p>
+</section>
+
+<section>
+  <h2>हमारे उत्सव</h2>
+  <p>अपना कैलेंडर चिह्नित करें, हम जश्न मनाने को उत्सुक हैं</p>
+  <div class="tl">
+    <div class="ev"><small>12 फ़र॰ 2027</small><h3>माता पूजन</h3><p>02:00 PM<br>होटल उदाहरण, उदयपुर</p><a href="https://maps.google.com/?q=Udaipur" target="_blank" rel="noopener">रास्ता देखें</a></div>
+    <div class="ev"><small>12 फ़र॰ 2027</small><h3>मेहंदी</h3><p>07:00 PM<br>होटल उदाहरण, उदयपुर</p><a href="https://maps.google.com/?q=Udaipur" target="_blank" rel="noopener">रास्ता देखें</a></div>
+    <div class="ev"><small>13 फ़र॰ 2027</small><h3>संगीत</h3><p>07:00 PM<br>होटल उदाहरण, उदयपुर</p><a href="https://maps.google.com/?q=Udaipur" target="_blank" rel="noopener">रास्ता देखें</a></div>
+    <div class="ev"><small>14 फ़र॰ 2027</small><h3>हल्दी</h3><p>09:00 AM<br>होटल उदाहरण, उदयपुर</p><a href="https://maps.google.com/?q=Udaipur" target="_blank" rel="noopener">रास्ता देखें</a></div>
+    <div class="ev"><small>14 फ़र॰ 2027</small><h3>बारात</h3><p>03:00 PM<br>होटल उदाहरण, उदयपुर</p><a href="https://maps.google.com/?q=Udaipur" target="_blank" rel="noopener">रास्ता देखें</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>हमारा हैशटैग</h2>
+  <div id="tag" role="button" tabindex="0">#HarshSangMehak</div>
+  <p style="font-size:.85rem;margin-top:8px" id="tagmsg">कॉपी करने के लिए टैप करें</p>
+</section>
+
+<section>
+  <h2>आपसे मिलने की प्रतीक्षा में</h2>
+  <div class="venue">
+    <h3>होटल उदाहरण</h3>
+    <p>माता पूजन, मेहंदी, संगीत, हल्दी, बारात<br>लेक रोड, उदयपुर</p>
+    <a class="btn" href="https://maps.google.com/?q=Udaipur" target="_blank" rel="noopener">रास्ता देखें</a>
+  </div>
+  <h2 style="margin-top:34px">हमसे संपर्क करें</h2>
+  <p><b>श्री __ (नाम)</b></p>
+  <a class="btn" href="tel:+910000000000">कॉल करें</a>
+  <a class="btn wa" href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp</a>
+</section>
+
+<section>
+  <h2>उलटी गिनती शुरू</h2>
+  <p>हमारे परिवार प्रसन्न हैं कि आप हमारे जीवन के सबसे सुखद दिनों में से एक का उत्सव मनाने हमारे साथ जुड़ रहे हैं</p>
+  <div class="count" id="count"></div>
+</section>
+<footer>हर्ष &amp; महक के परिवार की ओर से ❤</footer>
+
+<script>
+(function(){
+  var gate=document.getElementById("gate"),song=document.getElementById("song"),mute=document.getElementById("mute");
+  document.getElementById("open").onclick=function(){
+    gate.classList.add("hide");mute.style.display="block";
+    song.play().catch(function(){});
+  };
+  mute.onclick=function(){
+    if(song.paused){song.play();mute.textContent="🔊"}else{song.pause();mute.textContent="🔇"}
+  };
+  var tag=document.getElementById("tag"),msg=document.getElementById("tagmsg");
+  function cp(){
+    try{navigator.clipboard.writeText(tag.textContent);msg.textContent="कॉपी हो गया ✓"}catch(e){}
+  }
+  tag.onclick=cp;tag.onkeydown=function(e){if(e.key==="Enter")cp()};
+
+  var T=new Date("2027-02-14T15:00:00+05:30").getTime(),c=document.getElementById("count");
+  function tick(){
+    var d=T-Date.now();
+    if(d<=0){c.textContent="आज शुभ दिन है!";return}
+    var u=[["दिन",864e5],["घंटे",36e5],["मिनट",6e4],["सेकंड",1e3]];
+    c.innerHTML=u.map(function(x){var n=Math.floor(d/x[1]);d-=n*x[1];return "<div><b>"+(n<10?"0":"")+n+"</b><span>"+x[0]+"</span></div>"}).join("");
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
